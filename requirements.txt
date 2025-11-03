@@ -1,0 +1,21 @@
+# OpenSearch and Vector Search
+opensearch-py==2.7.1
+
+# Embeddings
+sentence-transformers==3.3.1
+torch>=2.0.0
+
+# LLM API (OpenAI-compatible for LM Studio)
+openai==1.55.3
+
+# Document Processing
+PyPDF2==3.0.1
+python-docx==1.1.2
+
+# CLI and UI
+streamlit==1.40.1
+rich==13.9.4
+
+# Utilities
+python-dotenv==1.0.1
+tqdm==4.67.1

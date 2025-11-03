@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# OpenSearch
+opensearch-data/
+
+# Documents (keep sample, ignore user docs)
+documents/*.pdf
+documents/*.docx
+documents/*.txt
+!documents/sample_*.txt
+
+# Environment
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Models (if cached)
+models/
+*.bin
+*.safetensors
+
+# Logs
+*.log
+logs/
